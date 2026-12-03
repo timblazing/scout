@@ -16,6 +16,10 @@
       "Bash(go build:*)",
       "Bash(go test:*)",
       "Bash(go vet:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
     ]
   }
 }
